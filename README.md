@@ -1,5 +1,13 @@
 # project-py
 
+## Featured game · Last Relay
+
+[Download the standalone game](https://raw.githubusercontent.com/mrinal788011-ai/project-py/main/last-relay/index.html) and open the saved HTML file in a browser, or open `last-relay/index.html` after cloning. No installation or internet connection is needed to play.
+
+Deliver power cells across three districts while an interceptor tracks your route. Move with WASD, arrow keys, or the on-screen pad. Press X to freeze the drone for two of its moves and P to pause. Return to each depot with every cell and try to beat your best turn count.
+
+## Python mini-projects
+
 Three standalone Python mini-projects for the terminal. Each runs with Python 3.8+ and the standard library.
 
 | Project | Try it | What it does |
